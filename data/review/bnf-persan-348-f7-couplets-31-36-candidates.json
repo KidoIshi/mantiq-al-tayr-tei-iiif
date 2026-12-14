@@ -51,25 +51,25 @@
       "id": "0033b",
       "candidate": "او ز غنچه خون در آن پیکان کند",
       "zone": {"ulx": 350, "uly": 1650, "lrx": 1400, "lry": 1810},
-      "confidence": "medium",
-      "question": "Confirm در آن versus درون from the manuscript form.",
-      "status": "ai-candidate-unreviewed"
+      "confidence": "high",
+      "review_note": "The researcher confirmed در آن.",
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0034a",
-      "candidate": "یاسمین را چار برگی بر نهد",
+      "candidate": "یاسمین را چار ترکی بر نهد",
       "zone": {"ulx": 1000, "uly": 1780, "lrx": 1800, "lry": 1940},
-      "confidence": "medium",
-      "question": "The enlarged manuscript image supports برگی; confirm the letter sequence without normalizing it from comparison texts.",
-      "status": "ai-candidate-unreviewed"
+      "confidence": "high",
+      "review_note": "The researcher read the word after چار as ترکی.",
+      "status": "researcher-corrected-candidate"
     },
     {
       "id": "0034b",
       "candidate": "لاله را از خون کله بر سر نهد",
       "zone": {"ulx": 350, "uly": 1780, "lrx": 1400, "lry": 1940},
-      "confidence": "medium",
-      "question": "Confirm کله and whether any additional letter is visible.",
-      "status": "ai-candidate-unreviewed"
+      "confidence": "high",
+      "review_note": "The researcher approved the candidate unchanged.",
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0035a",
@@ -87,19 +87,20 @@
     },
     {
       "id": "0036a",
-      "candidate": "عقل کار افتاده و دل داده زوست",
+      "candidate": "عقل کار افتاده دل داده زوست",
       "zone": {"ulx": 1000, "uly": 2040, "lrx": 1800, "lry": 2200},
-      "confidence": "medium",
-      "question": "Confirm the conjunction و after افتاده and the absence of جان.",
-      "status": "ai-candidate-unreviewed"
+      "confidence": "high",
+      "punctuation_observation": "A punctuation mark follows افتاده; it is not the conjunction و.",
+      "review_note": "The researcher confirmed the reading without و and identified the following mark as punctuation.",
+      "status": "researcher-corrected-candidate"
     },
     {
       "id": "0036b",
-      "candidate": "آسمان گردان زمین استاده",
+      "candidate": "آسمان گردان زمین استاده زوست",
       "zone": {"ulx": 350, "uly": 2040, "lrx": 1400, "lry": 2200},
-      "confidence": "low",
-      "question": "Confirm استاده and whether any final word or strokes follow it; no text has been supplied from a comparison edition.",
-      "status": "ai-candidate-unreviewed"
+      "confidence": "high",
+      "review_note": "The researcher identified the final word as زوست and confirmed استاده.",
+      "status": "researcher-corrected-candidate"
     }
   ]
 }
