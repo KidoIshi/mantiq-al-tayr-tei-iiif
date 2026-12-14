@@ -57,10 +57,10 @@
     },
     {
       "id": "0034a",
-      "candidate": "یاسمین را چار ترکی بر نهد",
+      "candidate": "یاسمین را چار برگی بر نهد",
       "zone": {"ulx": 1000, "uly": 1780, "lrx": 1800, "lry": 1940},
-      "confidence": "low",
-      "question": "The word after چار appears to be ترکی; confirm the letter sequence without normalizing it from comparison texts.",
+      "confidence": "medium",
+      "question": "The enlarged manuscript image supports برگی; confirm the letter sequence without normalizing it from comparison texts.",
       "status": "ai-candidate-unreviewed"
     },
     {
