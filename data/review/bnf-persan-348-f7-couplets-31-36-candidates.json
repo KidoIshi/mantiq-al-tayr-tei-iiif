@@ -20,11 +20,11 @@
     },
     {
       "id": "0031b",
-      "candidate": "گاو را ز ناله زار آورد",
+      "candidate": "گاو را در ناله زار آورد",
       "zone": {"ulx": 350, "uly": 1390, "lrx": 1400, "lry": 1550},
-      "confidence": "medium",
-      "question": "Confirm whether the short element before ناله is ز and whether an initial ا is present.",
-      "status": "ai-candidate-unreviewed"
+      "confidence": "high",
+      "review_note": "The researcher identified در; enlarged image review confirmed a separate dal followed by re.",
+      "status": "researcher-corrected-candidate"
     },
     {
       "id": "0032a",
