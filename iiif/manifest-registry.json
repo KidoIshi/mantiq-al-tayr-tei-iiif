@@ -45,7 +45,7 @@
       },
       "text_alignment": {
         "status": "project-researcher-reviewed-sample",
-        "reason": "The project researcher reviewed the readings and image regions for 30 couplets / 60 hemistichs against scans f6 and f7; this is not external peer review. The alignment is exported as two Canvas-specific IIIF Presentation 3 AnnotationPages."
+        "reason": "The project researcher reviewed the readings and image regions for 36 couplets / 72 hemistichs against scans f6 and f7; this is not external peer review. The alignment is exported as two Canvas-specific IIIF Presentation 3 AnnotationPages."
       }
     },
     {
@@ -56,7 +56,7 @@
       "object_url": "https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_FSC-MS-28/",
       "manifest": "https://ids.si.edu/ids/manifest/FS-7342_15",
       "presentation_api": "2.x / Shared Canvas representation; seven separate single-image manifests are exposed on the object page",
-      "scope": "seven published object images, not a complete-codex sequence; FS-7342_15 contains the opening text",
+      "scope": "seven published object images, not a complete-codex sequence; FS-7342_15 contains the opening text, while the other published images are the binding and five selected illustrated folios",
       "script_assessment": {
         "value": "nasta'liq book hand",
         "certainty": "high",
@@ -78,15 +78,25 @@
       ],
       "verified": {
         "manifest_retrievable": true,
-        "checked_on": "2026-11-11",
+        "checked_on": "2026-12-14",
         "canvas_count": 1,
         "object_image_count": 7,
         "image_api": "2.0 level 2",
-        "opening_image": "FS-7342_15"
+        "opening_image": "FS-7342_15",
+        "published_media_ids": [
+          "FS-8501_25",
+          "FS-7342_15",
+          "FS-FSC-MS-28_001",
+          "FS-FSC-MS-28_002",
+          "FS-FSC-MS-28_003",
+          "FS-FSC-MS-28_004",
+          "FS-FSC-MS-28_005"
+        ],
+        "continuous_opening_after_couplet_9_available": false
       },
       "text_alignment": {
         "status": "project-researcher-reviewed-opening-transcription",
-        "reason": "FS-7342_15 contains nine opening couplets corresponding to the Persan 348 sample. The project researcher approved all 9 couplets / 18 hemistichs and all 18 image regions after reviewing the AI-proposed coordinates. FSC-MS-28 وان stands against Persan 348 وین at 0004b; the د in دگر remains encoded as unclear because it cannot be independently identified in the image. The central portion of 0006a is covered by a physical repair and is encoded as a gap rather than silently supplied from Persan 348."
+        "reason": "FS-7342_15 contains nine opening couplets corresponding to the Persan 348 sample. The project researcher approved all 9 couplets / 18 hemistichs and all 18 image regions after reviewing the AI-proposed coordinates. FSC-MS-28 وان stands against Persan 348 وین at 0004b; the د in دگر remains encoded as unclear because it cannot be independently identified in the image. The central portion of 0006a is covered by a physical repair and is encoded as a gap rather than silently supplied from Persan 348. The next opening page is not among the seven published images, so a continuous transcription from couplet 10 cannot be made from the currently exposed IIIF resources."
       }
     },
     {
