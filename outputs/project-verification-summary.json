@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-14T08:23:18.317387+00:00",
+  "generated_at": "2026-12-14T08:30:02.501248+00:00",
   "project": "Manṭiq al-ṭayr TEI–IIIF prototype",
   "environment": {
-    "git_commit": "686e704a1ee0b03d93cfd7d93d48bf60f621c5fb",
+    "git_commit": "c450f402b05ed5e6d7c15fc1515c5c6e7cdbb4de",
     "python": "3.12.10",
     "platform": "Windows-11-10.0.26300-SP0",
     "java": "openjdk version \"21.0.13\" 2026-10-20 LTS"

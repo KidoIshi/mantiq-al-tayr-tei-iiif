@@ -462,6 +462,12 @@
       const fscLines = witnessGroups.fsc28.reduce((sum, group) => sum + directChildren(group, 'l').length, 0);
       const bnfCandidateRegions = [...zoneMap.values()].filter(zone => zone.witnessKey === 'bnf348' && !zone.researcherReviewed).length;
       const bnfReviewedRegions = bnfLines - bnfCandidateRegions;
+      const bnfRegionNote = bnfCandidateRegions === 0
+        ? `${bnfReviewedRegions}領域はすべて研究者確認済みです。`
+        : `${bnfReviewedRegions}領域は研究者確認済み、末尾${bnfCandidateRegions}領域はAI候補・目視未確認です。`;
+      const bnfAlignmentNote = bnfCandidateRegions === 0
+        ? `画像領域${bnfReviewedRegions}件もすべて研究者確認済みです。`
+        : `画像領域は${bnfReviewedRegions}件確認済み、${bnfCandidateRegions}件がAI候補・目視未確認です。`;
       const parallelCounts = { match: 0, variant: 0, gap: 0 };
       witnessGroups.fsc28.forEach(fscGroup => {
         const bnfGroup = groupIndexes.bnf348.get(fscGroup.getAttribute('n'));
@@ -474,8 +480,8 @@
       document.body.classList.toggle('parallel-view', witnessMode === 'parallel');
       if (witnessMode === 'bnf348') {
         heading.textContent = `Persan 348 写本転写（${bnfCouplets}対句）`;
-        note.innerHTML = `第1〜第${bnfCouplets}対句の読みは研究者が画像と照合した転写です。${bnfReviewedRegions}領域は研究者確認済み、末尾${bnfCandidateRegions}領域はAI候補・目視未確認です。正規化候補は写本転写と区別して表示します。<a href="../data/tei/bnf-persan-348-f6-sample.xml">TEI XML</a>・注釈 <a href="../iiif/bnf-persan-348-f6-annotations.json">f6</a>/<a href="../iiif/bnf-persan-348-f7-annotations.json">f7</a>/<a href="../iiif/bnf-persan-348-f8-annotations.json">f8</a>・<a href="https://gallica.bnf.fr/ark:/12148/btv1b10091505x">公式資料</a>・<a href="https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica">利用条件</a>`;
-        alignment.textContent = `BnF Persan 348（1492年）の公開IIIF画像です。${bnfCouplets}対句・${bnfLines}半句の読みは研究者確認済みです。画像領域は${bnfReviewedRegions}件確認済み、${bnfCandidateRegions}件がAI候補・目視未確認です。Source gallica.bnf.fr / Bibliothèque nationale de France`;
+        note.innerHTML = `第1〜第${bnfCouplets}対句の読みは研究者が画像と照合した転写です。${bnfRegionNote}正規化候補は写本転写と区別して表示します。<a href="../data/tei/bnf-persan-348-f6-sample.xml">TEI XML</a>・注釈 <a href="../iiif/bnf-persan-348-f6-annotations.json">f6</a>/<a href="../iiif/bnf-persan-348-f7-annotations.json">f7</a>/<a href="../iiif/bnf-persan-348-f8-annotations.json">f8</a>・<a href="https://gallica.bnf.fr/ark:/12148/btv1b10091505x">公式資料</a>・<a href="https://gallica.bnf.fr/accueil/fr/html/conditions-dutilisation-de-gallica">利用条件</a>`;
+        alignment.textContent = `BnF Persan 348（1492年）の公開IIIF画像です。${bnfCouplets}対句・${bnfLines}半句の読みは研究者確認済みです。${bnfAlignmentNote}Source gallica.bnf.fr / Bibliothèque nationale de France`;
       } else if (witnessMode === 'fsc28') {
         heading.textContent = `FSC-MS-28 独立転写（冒頭${fscCouplets}対句）`;
         note.innerHTML = 'FSC-MS-28をPersan 348から独立して転写した表示です。判読不確実な字母は点線、補修紙で覆われる箇所は［…］で示します。<a href="../outputs/fsc-ms-28-opening-review-ja.md">転写確認票</a>・<a href="../iiif/fsc-ms-28-FS-7342_15-annotations.json">IIIF注釈</a>・<a href="https://asia.si.edu/explore-art-culture/collections/search/edanmdm:fsg_FSC-MS-28/">公式資料</a>・<a href="https://www.si.edu/termsofuse">利用条件</a>';

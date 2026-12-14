@@ -52,7 +52,7 @@
       },
       "text_alignment": {
         "status": "project-researcher-reviewed-sample",
-        "reason": "The project researcher reviewed the readings for 42 couplets / 84 hemistichs against scans f6, f7 and f8. Image regions for the first 36 couplets / 72 hemistichs are researcher-reviewed; the 12 regions for couplets 37–42 remain AI candidates pending visual review. This is not external peer review."
+        "reason": "The project researcher reviewed the readings and image regions for 42 couplets / 84 hemistichs against scans f6, f7 and f8; this is not external peer review. The alignment is exported as three Canvas-specific IIIF Presentation 3 AnnotationPages."
       }
     },
     {

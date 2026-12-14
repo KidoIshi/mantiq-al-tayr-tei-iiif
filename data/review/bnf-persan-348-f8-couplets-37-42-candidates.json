@@ -3,11 +3,11 @@
     "witness": "BnF Persan 348",
     "canvas": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f8",
     "image_service": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/f8",
-    "status": "All twelve readings researcher-approved on 2026-12-14; region boundaries remain AI candidates pending visual review"
+    "status": "All twelve readings and all twelve region boundaries researcher-approved on 2026-12-14"
   },
   "policy": {
     "source_first": "Candidates were read from the manuscript image. Comparison texts were used only after image reading and must not silently replace manuscript forms.",
-    "tei_status": "The approved readings have been added to the project TEI; region boundaries remain candidates until visual review.",
+    "tei_status": "The approved readings and researcher-reviewed region boundaries have been added to the project TEI.",
     "pairing": "The right and left columns at the same height are provisionally paired as the first and second hemistich.",
     "spacing": "Joined prepositions and historical spacing are retained provisionally where visible; the researcher must approve diplomatic spacing."
   },
