@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T06:36:06.276162+00:00",
+  "generated_at": "2026-12-14T06:39:31.047007+00:00",
   "tei_file": "data\\tei\\bnf-persan-348-f6-sample.xml",
-  "tei_sha256": "6d38939f92234559cb89ab3fa40280534d1f0dbc596c3ec26bf6e0b022e61441",
+  "tei_sha256": "2a46ab313e68edd829976e66801b4efadd470c5058089d97d4dae8e9c863b3bf",
   "annotation_pages": [
     {
       "annotation_page": "iiif\\bnf-persan-348-f6-annotations.json",

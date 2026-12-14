@@ -138,6 +138,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc status="draft">
+      <change when="2026-12-14" who="#resp-researcher-review">Persan 348第31〜第36対句に対応する12画像領域について、文字の見切れと隣接行の混入を研究者が目視確認し、すべて承認した。</change>
       <change when="2026-12-14" who="#resp-ai-transcription">第31〜第36対句の画像領域候補を、同じ頁の第25〜第30対句で確認済みの領域寸法（各列600×160px）と列位置に合わせて縮小した。本文の読みに変更はない。</change>
       <change when="2026-12-14" who="#resp-researcher-review">Persan 348第31〜第36対句の全12半句を研究者が承認した。0031bは「در」、0033bは「در آن」、0034aは「ترکی」、0034bは「کله」、0036aは接続詞「و」を含まない読み、0036bは末尾の「زوست」を確認した。</change>
       <change when="2026-12-14" who="#resp-ai-transcription">scan f7左頁下部の第31〜第36対句について、IIIF画像に基づく転写候補と12個の画像領域候補を作成した。研究者による読みの訂正・承認後に本文へ追加した。新規画像領域はAI候補であり、境界の目視確認は別途必要である。</change>
@@ -253,18 +254,18 @@
       <zone xml:id="bnf348.f7.z029b" ulx="740" uly="1130" lrx="1340" lry="1290"/>
       <zone xml:id="bnf348.f7.z030a" ulx="1100" uly="1260" lrx="1700" lry="1420"/>
       <zone xml:id="bnf348.f7.z030b" ulx="740" uly="1260" lrx="1340" lry="1420"/>
-      <zone xml:id="bnf348.f7.z031a" ulx="1100" uly="1390" lrx="1700" lry="1550" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z031b" ulx="740" uly="1390" lrx="1340" lry="1550" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z032a" ulx="1100" uly="1520" lrx="1700" lry="1680" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z032b" ulx="740" uly="1520" lrx="1340" lry="1680" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z033a" ulx="1100" uly="1650" lrx="1700" lry="1810" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z033b" ulx="740" uly="1650" lrx="1340" lry="1810" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z034a" ulx="1100" uly="1780" lrx="1700" lry="1940" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z034b" ulx="740" uly="1780" lrx="1340" lry="1940" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z035a" ulx="1100" uly="1910" lrx="1700" lry="2070" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z035b" ulx="740" uly="1910" lrx="1340" lry="2070" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z036a" ulx="1100" uly="2040" lrx="1700" lry="2200" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z036b" ulx="740" uly="2040" lrx="1340" lry="2200" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z031a" ulx="1100" uly="1390" lrx="1700" lry="1550" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z031b" ulx="740" uly="1390" lrx="1340" lry="1550" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z032a" ulx="1100" uly="1520" lrx="1700" lry="1680" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z032b" ulx="740" uly="1520" lrx="1340" lry="1680" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z033a" ulx="1100" uly="1650" lrx="1700" lry="1810" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z033b" ulx="740" uly="1650" lrx="1340" lry="1810" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z034a" ulx="1100" uly="1780" lrx="1700" lry="1940" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z034b" ulx="740" uly="1780" lrx="1340" lry="1940" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z035a" ulx="1100" uly="1910" lrx="1700" lry="2070" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z035b" ulx="740" uly="1910" lrx="1340" lry="2070" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z036a" ulx="1100" uly="2040" lrx="1700" lry="2200" resp="#resp-ai-transcription #resp-researcher-review"/>
+      <zone xml:id="bnf348.f7.z036b" ulx="740" uly="2040" lrx="1340" lry="2200" resp="#resp-ai-transcription #resp-researcher-review"/>
     </surface>
     <surface xml:id="fsc28.fs7342-15" n="FS-7342_15" corresp="https://ids.si.edu/ids/iiif/canvas-FS-7342_15" ulx="0" uly="0" lrx="2090" lry="3520">
       <graphic url="https://ids.si.edu/ids/iiif/FS-7342_15/full/full/0/default.jpg" width="2090px" height="3520px"/>
@@ -292,7 +293,7 @@
     <body>
       <div type="section" subtype="invocation" xml:id="mt.bnf348.invocation" source="#wit-bnf348">
         <head>آغاز نسخه</head>
-        <note type="status" xml:lang="ja">第1〜第36対句の読み、正規化範囲、および0005a・0005b・0007aの3つの正規化形は、プロジェクト担当研究者が写本画像と照合して確認した。第1〜第30対句の60画像領域は研究者確認済みで、第31〜第36対句の12画像領域はAI候補として目視確認待ちである。0004bにはFSC-MS-28の「وان」とPersan 348の「وین」を非選択的校異として記録した。FSC-MS-28の後続語は「دگر」を採用するが、「د」の筆画だけは画像上で独立確認できないためunclearとした。FSC-MS-28の18画像領域もプロジェクト担当研究者が確認した。これは外部査読済みであることを意味しない。Persan 348の承認済み本文範囲にunclearはない。</note>
+        <note type="status" xml:lang="ja">第1〜第36対句の読み、正規化範囲、および0005a・0005b・0007aの3つの正規化形は、プロジェクト担当研究者が写本画像と照合して確認した。第1〜第36対句の72画像領域も研究者確認済みである。0004bにはFSC-MS-28の「وان」とPersan 348の「وین」を非選択的校異として記録した。FSC-MS-28の後続語は「دگر」を採用するが、「د」の筆画だけは画像上で独立確認できないためunclearとした。FSC-MS-28の18画像領域もプロジェクト担当研究者が確認した。これは外部査読済みであることを意味しない。Persan 348の承認済み本文範囲にunclearはない。</note>
         <pb n="scan-f6" facs="#bnf348.f6"/>
         <lg type="couplet" n="0001" xml:id="mt.bnf348.0001">
           <l n="a" xml:id="mt.bnf348.0001.a" facs="#bnf348.f6.z001a">آفرین جان آفرین پاک را</l>
