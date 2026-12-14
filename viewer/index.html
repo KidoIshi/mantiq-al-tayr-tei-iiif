@@ -75,10 +75,24 @@
     #viewer { position: relative; z-index: 1; min-height: 0; overflow: hidden; }
     @media (max-width: 800px) {
       body { height: auto; min-height: 100%; }
-      main { grid-template-columns: 1fr; grid-template-rows: minmax(420px, 55vh) minmax(520px, 70vh); }
+      main { display: block; width: 100%; min-width: 0; overflow-x: hidden; }
       body.parallel-view main { grid-template-columns: 1fr; }
-      #text-panel { border-right: 0; border-bottom: 1px solid var(--line); }
+      #text-panel { width: 100%; min-width: 0; overflow: visible; padding: 1rem .9rem 1.4rem; border-right: 0; border-bottom: 1px solid var(--line); }
+      #image-panel { width: 100%; min-width: 0; min-height: 760px; grid-template-rows: auto auto minmax(520px, 70vh); }
+      #region-card { grid-template-columns: minmax(0, 1fr); }
       .parallel-grid, #region-images.comparison { grid-template-columns: 1fr; }
+      .parallel-couplet { padding-left: 2.4rem; }
+      .note, .hemistich { overflow-wrap: break-word; }
+      .region-figure img { height: auto; max-height: 32vh; }
+    }
+    @media (max-width: 480px) {
+      header { padding: .6rem .75rem; }
+      h1 { font-size: 1.2rem; }
+      .reading-mode button { min-height: 44px; }
+      .couplet { padding-left: 2.15rem; }
+      .hemistich { font-size: 1.08rem; }
+      #image-panel { min-height: 700px; grid-template-rows: auto auto minmax(460px, 68vh); }
+      #region-card { padding: .6rem; }
     }
   </style>
 </head>

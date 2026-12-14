@@ -33,6 +33,23 @@ def main() -> int:
         "variant_and_gap_labels": "本文異同" in html and "補修による欠損" in html,
         "mirador_subresource_integrity": "integrity=\"sha384-" in html and "crossorigin=\"anonymous\"" in html,
         "tei_driven_display_counts": "const bnfCouplets = witnessGroups.bnf348.length" in html,
+        "mobile_single_column_layout": all(
+            token in html
+            for token in (
+                "@media (max-width: 800px)",
+                "main { display: block; width: 100%;",
+                "#region-card { grid-template-columns: minmax(0, 1fr); }",
+                "#text-panel { width: 100%; min-width: 0; overflow: visible;",
+                ".note, .hemistich { overflow-wrap: break-word; }",
+            )
+        ),
+        "mobile_touch_targets": all(
+            token in html
+            for token in (
+                "@media (max-width: 480px)",
+                ".reading-mode button { min-height: 44px; }",
+            )
+        ),
     }
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
