@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-14T00:15:43.388244+00:00",
+  "generated_at": "2026-12-14T06:29:15.140164+00:00",
   "viewer": "viewer\\index.html",
   "all_passed": true,
   "checks": {
@@ -13,7 +13,11 @@
     "two_mirador_manifests": true,
     "variant_and_gap_labels": true,
     "mirador_subresource_integrity": true,
-    "tei_driven_display_counts": true
+    "tei_driven_display_counts": true,
+    "mobile_single_column_layout": true,
+    "mobile_touch_targets": true,
+    "tei_cache_refresh": true,
+    "candidate_region_labeling": true
   },
   "manual_browser_check_record": {
     "performed_by_this_script": false,

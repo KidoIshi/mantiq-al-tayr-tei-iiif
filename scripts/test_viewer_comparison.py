@@ -50,6 +50,15 @@ def main() -> int:
                 ".reading-mode button { min-height: 44px; }",
             )
         ),
+        "tei_cache_refresh": "{ cache: 'no-store' }" in html,
+        "candidate_region_labeling": all(
+            token in html
+            for token in (
+                "researcherReviewed:",
+                "AI領域候補・目視未確認",
+                "bnfCandidateRegions",
+            )
+        ),
     }
     payload = {
         "generated_at": datetime.now(timezone.utc).isoformat(),

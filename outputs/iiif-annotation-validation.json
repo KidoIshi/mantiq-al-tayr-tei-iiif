@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-14T00:15:44.891323+00:00",
+  "generated_at": "2026-12-14T06:29:16.732041+00:00",
   "tei_file": "data\\tei\\bnf-persan-348-f6-sample.xml",
-  "tei_sha256": "90c7a98415e94dbbb10fab324592a73b95591a934ab55d5d288de5e26fdf0afd",
+  "tei_sha256": "8f2aef478f5376b128c68d03f67c428ec23c48599ae0eae86bc76998e940ac06",
   "annotation_pages": [
     {
       "annotation_page": "iiif\\bnf-persan-348-f6-annotations.json",
@@ -13,10 +13,10 @@
     },
     {
       "annotation_page": "iiif\\bnf-persan-348-f7-annotations.json",
-      "annotation_page_sha256": "00c3543f26cb472579ed925599f294010eed4f5fbf72b575b3e9fc89351fe631",
+      "annotation_page_sha256": "62abb6b73fe98671c2fc257acb9b459d7502a5d03468b8b453d116c25fdf6f61",
       "canvas": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7",
-      "tei_lines": 36,
-      "annotations": 36,
+      "tei_lines": 48,
+      "annotations": 48,
       "errors": []
     },
     {
@@ -42,8 +42,8 @@
   "counts": {
     "canvases": 3,
     "annotation_pages": 3,
-    "tei_lines": 78,
-    "annotations": 78
+    "tei_lines": 90,
+    "annotations": 90
   },
   "errors": []
 }

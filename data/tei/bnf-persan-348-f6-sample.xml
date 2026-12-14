@@ -19,7 +19,7 @@
           <name>AI-assisted TEI・IIIF project workflow</name>
         </respStmt>
         <respStmt xml:id="resp-researcher-review">
-          <resp>Persan 348第1〜第30対句およびFSC-MS-28第1〜第9対句の写本読解、正規化方針、画像領域の学術的確認</resp>
+          <resp>Persan 348第1〜第36対句およびFSC-MS-28第1〜第9対句の写本読解、正規化方針、画像領域の学術的確認</resp>
           <name ref="https://orcid.org/0009-0009-2254-2189">石川 喜堂 (Kido Ishikawa)</name>
         </respStmt>
       </titleStmt>
@@ -138,6 +138,8 @@
       </langUsage>
     </profileDesc>
     <revisionDesc status="draft">
+      <change when="2026-12-14" who="#resp-researcher-review">Persan 348第31〜第36対句の全12半句を研究者が承認した。0031bは「در」、0033bは「در آن」、0034aは「ترکی」、0034bは「کله」、0036aは接続詞「و」を含まない読み、0036bは末尾の「زوست」を確認した。</change>
+      <change when="2026-12-14" who="#resp-ai-transcription">scan f7左頁下部の第31〜第36対句について、IIIF画像に基づく転写候補と12個の画像領域候補を作成した。研究者による読みの訂正・承認後に本文へ追加した。新規画像領域はAI候補であり、境界の目視確認は別途必要である。</change>
       <change when="2026-11-14" who="#resp-ai-transcription #resp-researcher-review">Zenodoのrelated identifierとして公開閲覧画面を登録するため、公式仕様に従う.zenodo.jsonを追加した。本文転写、校合結果、画像領域に変更はない。</change>
       <change when="2026-11-14" who="#resp-ai-transcription #resp-researcher-review">Zenodo公開記録からGitHub PagesのTEI・IIIF閲覧画面へ直接移動できるよう、公開メタデータとREADMEへデモURLを追加した。本文転写、校合結果、画像領域に変更はない。</change>
       <change when="2026-11-14" who="#resp-ai-transcription #resp-researcher-review">公開英語メタデータを二写本という実際の範囲に合わせ、AI支援、人間による設計・実装構造・検証結果の確認、および追加AIコードレビューの役割を区別して記述した。本文転写、校合結果、画像領域に変更はない。</change>
@@ -250,6 +252,18 @@
       <zone xml:id="bnf348.f7.z029b" ulx="740" uly="1130" lrx="1340" lry="1290"/>
       <zone xml:id="bnf348.f7.z030a" ulx="1100" uly="1260" lrx="1700" lry="1420"/>
       <zone xml:id="bnf348.f7.z030b" ulx="740" uly="1260" lrx="1340" lry="1420"/>
+      <zone xml:id="bnf348.f7.z031a" ulx="1000" uly="1390" lrx="1800" lry="1550" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z031b" ulx="350" uly="1390" lrx="1400" lry="1550" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z032a" ulx="1000" uly="1520" lrx="1800" lry="1680" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z032b" ulx="350" uly="1520" lrx="1400" lry="1680" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z033a" ulx="1000" uly="1650" lrx="1800" lry="1810" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z033b" ulx="350" uly="1650" lrx="1400" lry="1810" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z034a" ulx="1000" uly="1780" lrx="1800" lry="1940" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z034b" ulx="350" uly="1780" lrx="1400" lry="1940" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z035a" ulx="1000" uly="1910" lrx="1800" lry="2070" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z035b" ulx="350" uly="1910" lrx="1400" lry="2070" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z036a" ulx="1000" uly="2040" lrx="1800" lry="2200" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z036b" ulx="350" uly="2040" lrx="1400" lry="2200" resp="#resp-ai-transcription"/>
     </surface>
     <surface xml:id="fsc28.fs7342-15" n="FS-7342_15" corresp="https://ids.si.edu/ids/iiif/canvas-FS-7342_15" ulx="0" uly="0" lrx="2090" lry="3520">
       <graphic url="https://ids.si.edu/ids/iiif/FS-7342_15/full/full/0/default.jpg" width="2090px" height="3520px"/>
@@ -277,7 +291,7 @@
     <body>
       <div type="section" subtype="invocation" xml:id="mt.bnf348.invocation" source="#wit-bnf348">
         <head>آغاز نسخه</head>
-        <note type="status" xml:lang="ja">第1〜第30対句の読み、正規化範囲、0005a・0005b・0007aの3つの正規化形、および60半句のBnF画像領域は、プロジェクト担当研究者が写本画像と照合して確認した。0004bにはFSC-MS-28の「وان」とPersan 348の「وین」を非選択的校異として記録した。FSC-MS-28の後続語は「دگر」を採用するが、「د」の筆画だけは画像上で独立確認できないためunclearとした。FSC-MS-28の18画像領域もプロジェクト担当研究者が確認した。これは外部査読済みであることを意味しない。Persan 348の承認済み範囲にunclearはない。</note>
+        <note type="status" xml:lang="ja">第1〜第36対句の読み、正規化範囲、および0005a・0005b・0007aの3つの正規化形は、プロジェクト担当研究者が写本画像と照合して確認した。第1〜第30対句の60画像領域は研究者確認済みで、第31〜第36対句の12画像領域はAI候補として目視確認待ちである。0004bにはFSC-MS-28の「وان」とPersan 348の「وین」を非選択的校異として記録した。FSC-MS-28の後続語は「دگر」を採用するが、「د」の筆画だけは画像上で独立確認できないためunclearとした。FSC-MS-28の18画像領域もプロジェクト担当研究者が確認した。これは外部査読済みであることを意味しない。Persan 348の承認済み本文範囲にunclearはない。</note>
         <pb n="scan-f6" facs="#bnf348.f6"/>
         <lg type="couplet" n="0001" xml:id="mt.bnf348.0001">
           <l n="a" xml:id="mt.bnf348.0001.a" facs="#bnf348.f6.z001a">آفرین جان آفرین پاک را</l>
@@ -401,6 +415,31 @@
         <lg type="couplet" n="0030" xml:id="mt.bnf348.0030" resp="#resp-ai-transcription #resp-researcher-review">
           <l n="a" xml:id="mt.bnf348.0030.a" facs="#bnf348.f7.z030a">چون فلک را کره سرکش کند</l>
           <l n="b" xml:id="mt.bnf348.0030.b" facs="#bnf348.f7.z030b">از هلالش نعل در آتش کند</l>
+        </lg>
+        <lg type="couplet" n="0031" xml:id="mt.bnf348.0031" resp="#resp-ai-transcription #resp-researcher-review">
+          <l n="a" xml:id="mt.bnf348.0031.a" facs="#bnf348.f7.z031a">ناقه از سنگی پدیدار آورد</l>
+          <l n="b" xml:id="mt.bnf348.0031.b" facs="#bnf348.f7.z031b">گاو را در ناله زار آورد</l>
+        </lg>
+        <lg type="couplet" n="0032" xml:id="mt.bnf348.0032" resp="#resp-ai-transcription #resp-researcher-review">
+          <l n="a" xml:id="mt.bnf348.0032.a" facs="#bnf348.f7.z032a">وز زمستان سیم بارد در نثار</l>
+          <l n="b" xml:id="mt.bnf348.0032.b" facs="#bnf348.f7.z032b">زر فشاند در خزان از شاخسار</l>
+        </lg>
+        <lg type="couplet" n="0033" xml:id="mt.bnf348.0033" resp="#resp-ai-transcription #resp-researcher-review">
+          <l n="a" xml:id="mt.bnf348.0033.a" facs="#bnf348.f7.z033a">گر کسی پیکان بخون پنهان کند</l>
+          <l n="b" xml:id="mt.bnf348.0033.b" facs="#bnf348.f7.z033b">او ز غنچه خون در آن پیکان کند</l>
+        </lg>
+        <lg type="couplet" n="0034" xml:id="mt.bnf348.0034" resp="#resp-ai-transcription #resp-researcher-review">
+          <l n="a" xml:id="mt.bnf348.0034.a" facs="#bnf348.f7.z034a">یاسمین را چار ترکی بر نهد</l>
+          <l n="b" xml:id="mt.bnf348.0034.b" facs="#bnf348.f7.z034b">لاله را از خون کله بر سر نهد</l>
+        </lg>
+        <lg type="couplet" n="0035" xml:id="mt.bnf348.0035" resp="#resp-ai-transcription #resp-researcher-review">
+          <l n="a" xml:id="mt.bnf348.0035.a" facs="#bnf348.f7.z035a">گه نهد بر فرق نرگس تاج زر</l>
+          <l n="b" xml:id="mt.bnf348.0035.b" facs="#bnf348.f7.z035b">گه کند در تاجش از شبنم گهر</l>
+        </lg>
+        <lg type="couplet" n="0036" xml:id="mt.bnf348.0036" resp="#resp-ai-transcription #resp-researcher-review">
+          <l n="a" xml:id="mt.bnf348.0036.a" facs="#bnf348.f7.z036a">عقل کار افتاده دل داده زوست</l>
+          <note type="palaeographic" target="#mt.bnf348.0036.a" xml:lang="ja">写本では「افتاده」の後に句読記号がある。研究者はこれを接続詞「و」ではないと判断した。現代ペルシア語のコンマを外交的本文へ代入せず、観察記録として保持する。</note>
+          <l n="b" xml:id="mt.bnf348.0036.b" facs="#bnf348.f7.z036b">آسمان گردان زمین استاده زوست</l>
         </lg>
       </div>
       <div type="witnessTranscription" subtype="opening" xml:id="mt.fsc28.opening" source="#wit-fsc28" resp="#resp-ai-transcription #resp-researcher-review">

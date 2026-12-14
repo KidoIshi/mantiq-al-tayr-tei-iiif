@@ -3,11 +3,11 @@
     "witness": "BnF Persan 348",
     "canvas": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7",
     "image_service": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/f7",
-    "status": "AI transcription and region candidates; researcher review required"
+    "status": "All twelve readings researcher-approved on 2026-12-14; region boundaries remain AI candidates pending visual review"
   },
   "policy": {
     "source_first": "Candidates were read from the manuscript image. Comparison texts must not silently supply or replace manuscript characters.",
-    "not_yet_tei": "Do not add these readings to the project TEI until researcher approval.",
+    "tei_status": "The approved readings have been added to the project TEI; region boundaries remain candidates until visual review.",
     "pairing": "The right and left columns at the same height are provisionally paired as the first and second hemistich."
   },
   "lines": [
@@ -16,7 +16,7 @@
       "candidate": "ناقه از سنگی پدیدار آورد",
       "zone": {"ulx": 1000, "uly": 1390, "lrx": 1800, "lry": 1550},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0031b",
@@ -24,28 +24,28 @@
       "zone": {"ulx": 350, "uly": 1390, "lrx": 1400, "lry": 1550},
       "confidence": "high",
       "review_note": "The researcher identified در; enlarged image review confirmed a separate dal followed by re.",
-      "status": "researcher-corrected-candidate"
+      "status": "researcher-reviewed-corrected"
     },
     {
       "id": "0032a",
       "candidate": "وز زمستان سیم بارد در نثار",
       "zone": {"ulx": 1000, "uly": 1520, "lrx": 1800, "lry": 1680},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0032b",
       "candidate": "زر فشاند در خزان از شاخسار",
       "zone": {"ulx": 350, "uly": 1520, "lrx": 1400, "lry": 1680},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0033a",
       "candidate": "گر کسی پیکان بخون پنهان کند",
       "zone": {"ulx": 1000, "uly": 1650, "lrx": 1800, "lry": 1810},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0033b",
@@ -61,7 +61,7 @@
       "zone": {"ulx": 1000, "uly": 1780, "lrx": 1800, "lry": 1940},
       "confidence": "high",
       "review_note": "The researcher read the word after چار as ترکی.",
-      "status": "researcher-corrected-candidate"
+      "status": "researcher-reviewed-corrected"
     },
     {
       "id": "0034b",
@@ -76,14 +76,14 @@
       "candidate": "گه نهد بر فرق نرگس تاج زر",
       "zone": {"ulx": 1000, "uly": 1910, "lrx": 1800, "lry": 2070},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0035b",
       "candidate": "گه کند در تاجش از شبنم گهر",
       "zone": {"ulx": 350, "uly": 1910, "lrx": 1400, "lry": 2070},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0036a",
@@ -92,7 +92,7 @@
       "confidence": "high",
       "punctuation_observation": "A punctuation mark follows افتاده; it is not the conjunction و.",
       "review_note": "The researcher confirmed the reading without و and identified the following mark as punctuation.",
-      "status": "researcher-corrected-candidate"
+      "status": "researcher-reviewed-corrected"
     },
     {
       "id": "0036b",
@@ -100,7 +100,7 @@
       "zone": {"ulx": 350, "uly": 2040, "lrx": 1400, "lry": 2200},
       "confidence": "high",
       "review_note": "The researcher identified the final word as زوست and confirmed استاده.",
-      "status": "researcher-corrected-candidate"
+      "status": "researcher-reviewed-corrected"
     }
   ]
 }
