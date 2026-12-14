@@ -1,6 +1,6 @@
 # FSC-MS-28連続転写可能性の調査記録
 
-調査日：2026年12月14日  
+調査日：2026年12月14日
 対象：Smithsonian National Museum of Asian Art, FSC-MS-28
 
 ## 結論
