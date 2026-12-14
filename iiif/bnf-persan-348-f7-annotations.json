@@ -451,7 +451,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1000,1390,800,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1100,1390,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0031.b",
@@ -463,7 +463,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=350,1390,1050,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=740,1390,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0032.a",
@@ -475,7 +475,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1000,1520,800,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1100,1520,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0032.b",
@@ -487,7 +487,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=350,1520,1050,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=740,1520,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0033.a",
@@ -499,7 +499,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1000,1650,800,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1100,1650,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0033.b",
@@ -511,7 +511,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=350,1650,1050,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=740,1650,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0034.a",
@@ -523,7 +523,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1000,1780,800,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1100,1780,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0034.b",
@@ -535,7 +535,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=350,1780,1050,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=740,1780,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0035.a",
@@ -547,7 +547,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1000,1910,800,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1100,1910,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0035.b",
@@ -559,7 +559,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=350,1910,1050,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=740,1910,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0036.a",
@@ -571,7 +571,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1000,2040,800,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=1100,2040,600,160"
     },
     {
       "id": "https://kidoishi.github.io/mantiq-al-tayr-tei-iiif/iiif/bnf-persan-348-f7-annotations.json#mt.bnf348.0036.b",
@@ -583,7 +583,7 @@
         "format": "text/plain",
         "language": "fa"
       },
-      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=350,2040,1050,160"
+      "target": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f7#xywh=740,2040,600,160"
     }
   ]
 }

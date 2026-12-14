@@ -14,14 +14,14 @@
     {
       "id": "0031a",
       "candidate": "ناقه از سنگی پدیدار آورد",
-      "zone": {"ulx": 1000, "uly": 1390, "lrx": 1800, "lry": 1550},
+      "zone": {"ulx": 1100, "uly": 1390, "lrx": 1700, "lry": 1550},
       "confidence": "high",
       "status": "researcher-reviewed-clear"
     },
     {
       "id": "0031b",
       "candidate": "گاو را در ناله زار آورد",
-      "zone": {"ulx": 350, "uly": 1390, "lrx": 1400, "lry": 1550},
+      "zone": {"ulx": 740, "uly": 1390, "lrx": 1340, "lry": 1550},
       "confidence": "high",
       "review_note": "The researcher identified در; enlarged image review confirmed a separate dal followed by re.",
       "status": "researcher-reviewed-corrected"
@@ -29,28 +29,28 @@
     {
       "id": "0032a",
       "candidate": "وز زمستان سیم بارد در نثار",
-      "zone": {"ulx": 1000, "uly": 1520, "lrx": 1800, "lry": 1680},
+      "zone": {"ulx": 1100, "uly": 1520, "lrx": 1700, "lry": 1680},
       "confidence": "high",
       "status": "researcher-reviewed-clear"
     },
     {
       "id": "0032b",
       "candidate": "زر فشاند در خزان از شاخسار",
-      "zone": {"ulx": 350, "uly": 1520, "lrx": 1400, "lry": 1680},
+      "zone": {"ulx": 740, "uly": 1520, "lrx": 1340, "lry": 1680},
       "confidence": "high",
       "status": "researcher-reviewed-clear"
     },
     {
       "id": "0033a",
       "candidate": "گر کسی پیکان بخون پنهان کند",
-      "zone": {"ulx": 1000, "uly": 1650, "lrx": 1800, "lry": 1810},
+      "zone": {"ulx": 1100, "uly": 1650, "lrx": 1700, "lry": 1810},
       "confidence": "high",
       "status": "researcher-reviewed-clear"
     },
     {
       "id": "0033b",
       "candidate": "او ز غنچه خون در آن پیکان کند",
-      "zone": {"ulx": 350, "uly": 1650, "lrx": 1400, "lry": 1810},
+      "zone": {"ulx": 740, "uly": 1650, "lrx": 1340, "lry": 1810},
       "confidence": "high",
       "review_note": "The researcher confirmed در آن.",
       "status": "researcher-reviewed-clear"
@@ -58,7 +58,7 @@
     {
       "id": "0034a",
       "candidate": "یاسمین را چار ترکی بر نهد",
-      "zone": {"ulx": 1000, "uly": 1780, "lrx": 1800, "lry": 1940},
+      "zone": {"ulx": 1100, "uly": 1780, "lrx": 1700, "lry": 1940},
       "confidence": "high",
       "review_note": "The researcher read the word after چار as ترکی.",
       "status": "researcher-reviewed-corrected"
@@ -66,7 +66,7 @@
     {
       "id": "0034b",
       "candidate": "لاله را از خون کله بر سر نهد",
-      "zone": {"ulx": 350, "uly": 1780, "lrx": 1400, "lry": 1940},
+      "zone": {"ulx": 740, "uly": 1780, "lrx": 1340, "lry": 1940},
       "confidence": "high",
       "review_note": "The researcher approved the candidate unchanged.",
       "status": "researcher-reviewed-clear"
@@ -74,21 +74,21 @@
     {
       "id": "0035a",
       "candidate": "گه نهد بر فرق نرگس تاج زر",
-      "zone": {"ulx": 1000, "uly": 1910, "lrx": 1800, "lry": 2070},
+      "zone": {"ulx": 1100, "uly": 1910, "lrx": 1700, "lry": 2070},
       "confidence": "high",
       "status": "researcher-reviewed-clear"
     },
     {
       "id": "0035b",
       "candidate": "گه کند در تاجش از شبنم گهر",
-      "zone": {"ulx": 350, "uly": 1910, "lrx": 1400, "lry": 2070},
+      "zone": {"ulx": 740, "uly": 1910, "lrx": 1340, "lry": 2070},
       "confidence": "high",
       "status": "researcher-reviewed-clear"
     },
     {
       "id": "0036a",
       "candidate": "عقل کار افتاده دل داده زوست",
-      "zone": {"ulx": 1000, "uly": 2040, "lrx": 1800, "lry": 2200},
+      "zone": {"ulx": 1100, "uly": 2040, "lrx": 1700, "lry": 2200},
       "confidence": "high",
       "punctuation_observation": "A punctuation mark follows افتاده; it is not the conjunction و.",
       "review_note": "The researcher confirmed the reading without و and identified the following mark as punctuation.",
@@ -97,7 +97,7 @@
     {
       "id": "0036b",
       "candidate": "آسمان گردان زمین استاده زوست",
-      "zone": {"ulx": 350, "uly": 2040, "lrx": 1400, "lry": 2200},
+      "zone": {"ulx": 740, "uly": 2040, "lrx": 1340, "lry": 2200},
       "confidence": "high",
       "review_note": "The researcher identified the final word as زوست and confirmed استاده.",
       "status": "researcher-reviewed-corrected"

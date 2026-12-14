@@ -138,6 +138,7 @@
       </langUsage>
     </profileDesc>
     <revisionDesc status="draft">
+      <change when="2026-12-14" who="#resp-ai-transcription">第31〜第36対句の画像領域候補を、同じ頁の第25〜第30対句で確認済みの領域寸法（各列600×160px）と列位置に合わせて縮小した。本文の読みに変更はない。</change>
       <change when="2026-12-14" who="#resp-researcher-review">Persan 348第31〜第36対句の全12半句を研究者が承認した。0031bは「در」、0033bは「در آن」、0034aは「ترکی」、0034bは「کله」、0036aは接続詞「و」を含まない読み、0036bは末尾の「زوست」を確認した。</change>
       <change when="2026-12-14" who="#resp-ai-transcription">scan f7左頁下部の第31〜第36対句について、IIIF画像に基づく転写候補と12個の画像領域候補を作成した。研究者による読みの訂正・承認後に本文へ追加した。新規画像領域はAI候補であり、境界の目視確認は別途必要である。</change>
       <change when="2026-11-14" who="#resp-ai-transcription #resp-researcher-review">Zenodoのrelated identifierとして公開閲覧画面を登録するため、公式仕様に従う.zenodo.jsonを追加した。本文転写、校合結果、画像領域に変更はない。</change>
@@ -252,18 +253,18 @@
       <zone xml:id="bnf348.f7.z029b" ulx="740" uly="1130" lrx="1340" lry="1290"/>
       <zone xml:id="bnf348.f7.z030a" ulx="1100" uly="1260" lrx="1700" lry="1420"/>
       <zone xml:id="bnf348.f7.z030b" ulx="740" uly="1260" lrx="1340" lry="1420"/>
-      <zone xml:id="bnf348.f7.z031a" ulx="1000" uly="1390" lrx="1800" lry="1550" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z031b" ulx="350" uly="1390" lrx="1400" lry="1550" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z032a" ulx="1000" uly="1520" lrx="1800" lry="1680" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z032b" ulx="350" uly="1520" lrx="1400" lry="1680" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z033a" ulx="1000" uly="1650" lrx="1800" lry="1810" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z033b" ulx="350" uly="1650" lrx="1400" lry="1810" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z034a" ulx="1000" uly="1780" lrx="1800" lry="1940" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z034b" ulx="350" uly="1780" lrx="1400" lry="1940" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z035a" ulx="1000" uly="1910" lrx="1800" lry="2070" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z035b" ulx="350" uly="1910" lrx="1400" lry="2070" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z036a" ulx="1000" uly="2040" lrx="1800" lry="2200" resp="#resp-ai-transcription"/>
-      <zone xml:id="bnf348.f7.z036b" ulx="350" uly="2040" lrx="1400" lry="2200" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z031a" ulx="1100" uly="1390" lrx="1700" lry="1550" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z031b" ulx="740" uly="1390" lrx="1340" lry="1550" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z032a" ulx="1100" uly="1520" lrx="1700" lry="1680" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z032b" ulx="740" uly="1520" lrx="1340" lry="1680" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z033a" ulx="1100" uly="1650" lrx="1700" lry="1810" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z033b" ulx="740" uly="1650" lrx="1340" lry="1810" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z034a" ulx="1100" uly="1780" lrx="1700" lry="1940" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z034b" ulx="740" uly="1780" lrx="1340" lry="1940" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z035a" ulx="1100" uly="1910" lrx="1700" lry="2070" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z035b" ulx="740" uly="1910" lrx="1340" lry="2070" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z036a" ulx="1100" uly="2040" lrx="1700" lry="2200" resp="#resp-ai-transcription"/>
+      <zone xml:id="bnf348.f7.z036b" ulx="740" uly="2040" lrx="1340" lry="2200" resp="#resp-ai-transcription"/>
     </surface>
     <surface xml:id="fsc28.fs7342-15" n="FS-7342_15" corresp="https://ids.si.edu/ids/iiif/canvas-FS-7342_15" ulx="0" uly="0" lrx="2090" lry="3520">
       <graphic url="https://ids.si.edu/ids/iiif/FS-7342_15/full/full/0/default.jpg" width="2090px" height="3520px"/>
