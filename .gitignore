@@ -17,3 +17,10 @@ tmp/
 # Conference-submission drafts and local PDF-generation helper are internal work products.
 outputs/dh2027-*
 scripts/create_dh2027_submission_pdf.py
+
+# The complete jTEI submission archive is retained locally during peer review.
+# Only its public metadata and checksums are tracked in the repository.
+submission-records/jtei-330-2026-12-14/A TEI Workflow for Aligning Persian Verse with IIIF Manuscript Images.docx
+submission-records/jtei-330-2026-12-14/article-source.md
+submission-records/jtei-330-2026-12-14/cover-letter-source.md
+submission-records/jtei-330-2026-12-14/figure-1-workflow-architecture.png
