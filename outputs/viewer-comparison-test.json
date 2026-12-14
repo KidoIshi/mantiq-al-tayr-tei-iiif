@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:47:26.256979+00:00",
+  "generated_at": "2026-12-14T08:23:16.280005+00:00",
   "viewer": "viewer\\index.html",
   "all_passed": true,
   "checks": {
@@ -14,6 +14,7 @@
     "variant_and_gap_labels": true,
     "mirador_subresource_integrity": true,
     "tei_driven_display_counts": true,
+    "all_bnf_annotation_links": true,
     "mobile_single_column_layout": true,
     "mobile_touch_targets": true,
     "tei_cache_refresh": true,

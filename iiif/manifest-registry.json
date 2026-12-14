@@ -22,11 +22,18 @@
           "width": 3669,
           "height": 2787,
           "verified_on": "2026-11-11"
+                },
+                {
+                    "id": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f8",
+                    "width": 3669,
+                    "height": 2787,
+                    "verified_on": "2026-12-14"
         }
       ],
       "project_annotation_pages": [
         "iiif/bnf-persan-348-f6-annotations.json",
-        "iiif/bnf-persan-348-f7-annotations.json"
+        "iiif/bnf-persan-348-f7-annotations.json",
+        "iiif/bnf-persan-348-f8-annotations.json"
       ],
       "scope": "complete digitisation presented as 223 viewer pages; manuscript catalogue describes 213 folios",
       "date": "1492-04-08",
@@ -45,7 +52,7 @@
       },
       "text_alignment": {
         "status": "project-researcher-reviewed-sample",
-        "reason": "The project researcher reviewed the readings and image regions for 36 couplets / 72 hemistichs against scans f6 and f7; this is not external peer review. The alignment is exported as two Canvas-specific IIIF Presentation 3 AnnotationPages."
+        "reason": "The project researcher reviewed the readings for 42 couplets / 84 hemistichs against scans f6, f7 and f8. Image regions for the first 36 couplets / 72 hemistichs are researcher-reviewed; the 12 regions for couplets 37–42 remain AI candidates pending visual review. This is not external peer review."
       }
     },
     {

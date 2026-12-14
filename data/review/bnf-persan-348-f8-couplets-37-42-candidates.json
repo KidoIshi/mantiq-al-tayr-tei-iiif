@@ -3,11 +3,11 @@
     "witness": "BnF Persan 348",
     "canvas": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/canvas/f8",
     "image_service": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b10091505x/f8",
-    "status": "AI transcription and region candidates; researcher review required"
+    "status": "All twelve readings researcher-approved on 2026-12-14; region boundaries remain AI candidates pending visual review"
   },
   "policy": {
     "source_first": "Candidates were read from the manuscript image. Comparison texts were used only after image reading and must not silently replace manuscript forms.",
-    "not_yet_tei": "Do not add these readings to the project TEI until researcher approval.",
+    "tei_status": "The approved readings have been added to the project TEI; region boundaries remain candidates until visual review.",
     "pairing": "The right and left columns at the same height are provisionally paired as the first and second hemistich.",
     "spacing": "Joined prepositions and historical spacing are retained provisionally where visible; the researcher must approve diplomatic spacing."
   },
@@ -18,21 +18,21 @@
       "zone": {"ulx": 2500, "uly": 600, "lrx": 3050, "lry": 760},
       "confidence": "high",
       "review_question": "Retain manuscript-style joined بماه?",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0037b",
       "candidate": "جمله ذرات بر ذاتش گواه",
       "zone": {"ulx": 2000, "uly": 600, "lrx": 2520, "lry": 760},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0038a",
       "candidate": "پستی خاک و بلندی فلک",
       "zone": {"ulx": 2500, "uly": 740, "lrx": 3050, "lry": 900},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0038b",
@@ -40,64 +40,64 @@
       "zone": {"ulx": 2000, "uly": 740, "lrx": 2520, "lry": 900},
       "confidence": "medium",
       "review_question": "Confirm گواهش and retain joined بیک?",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0039a",
       "candidate": "باد و خاک و آتش و خون آورد",
       "zone": {"ulx": 2500, "uly": 870, "lrx": 3050, "lry": 1030},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0039b",
       "candidate": "سر خویش از جمله بیرون آورد",
       "zone": {"ulx": 2000, "uly": 870, "lrx": 2520, "lry": 1030},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0040a",
       "candidate": "خاک ما گل کرد در چل بامداد",
       "zone": {"ulx": 2500, "uly": 1000, "lrx": 3050, "lry": 1160},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0040b",
-      "candidate": "بعد ازان جان را در او آرام داد",
+      "candidate": "بعد از آن جان را در او آرام داد",
       "zone": {"ulx": 2000, "uly": 1000, "lrx": 2520, "lry": 1160},
       "confidence": "medium",
-      "review_question": "Confirm joined ازان rather than از آن.",
-      "status": "ai-candidate-unreviewed"
+      "review_note": "The researcher required separated از آن.",
+      "status": "researcher-reviewed-corrected"
     },
     {
       "id": "0041a",
       "candidate": "جان چو در تن رفت و تن زو زنده شد",
       "zone": {"ulx": 2500, "uly": 1130, "lrx": 3050, "lry": 1290},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0041b",
       "candidate": "عقل دادش تا بدو بیننده شد",
       "zone": {"ulx": 2000, "uly": 1130, "lrx": 2520, "lry": 1290},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0042a",
       "candidate": "عقل را چون دید بینایی گرفت",
       "zone": {"ulx": 2500, "uly": 1260, "lrx": 3050, "lry": 1420},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     },
     {
       "id": "0042b",
       "candidate": "علم دادش تا شناسایی گرفت",
       "zone": {"ulx": 2000, "uly": 1260, "lrx": 2520, "lry": 1420},
       "confidence": "high",
-      "status": "ai-candidate-unreviewed"
+      "status": "researcher-reviewed-clear"
     }
   ]
 }

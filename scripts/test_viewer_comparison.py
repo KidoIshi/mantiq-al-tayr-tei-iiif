@@ -33,6 +33,10 @@ def main() -> int:
         "variant_and_gap_labels": "本文異同" in html and "補修による欠損" in html,
         "mirador_subresource_integrity": "integrity=\"sha384-" in html and "crossorigin=\"anonymous\"" in html,
         "tei_driven_display_counts": "const bnfCouplets = witnessGroups.bnf348.length" in html,
+        "all_bnf_annotation_links": all(
+            f"bnf-persan-348-{scan}-annotations.json" in html
+            for scan in ("f6", "f7", "f8")
+        ),
         "mobile_single_column_layout": all(
             token in html
             for token in (
