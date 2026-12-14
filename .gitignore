@@ -5,12 +5,16 @@ venv/
 work/
 .pytest_cache/
 .mypy_cache/
+.tmp/
 .DS_Store
 Thumbs.db
 *.log
 outputs/*.png
 outputs/*.jpg
 outputs/*.jpeg
+# Article drafts, submission materials, and rendered figures remain local while
+# the submitted article is under peer review.
+outputs/article/
 private/
 output/
 tmp/
