@@ -1,0 +1,42 @@
+{
+  "survey_date": "2026-12-14",
+  "status": "candidate survey; no third witness formally adopted yet",
+  "recommended_candidate": "sbb-ms-or-oct-268",
+  "candidates": [
+    {
+      "id": "sbb-ms-or-oct-268",
+      "repository": "Staatsbibliothek zu Berlin - Preussischer Kulturbesitz",
+      "shelfmark": "Ms. or. oct. 268",
+      "date": "1456",
+      "region": "probably western Iran; later restored in Istanbul",
+      "extent": "198 folios; 407 IIIF Canvases",
+      "manifest": "https://content.staatsbibliothek-berlin.de/dc/PPN616608314/manifest",
+      "catalogue": "https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN616608314",
+      "iiif_presentation": "2",
+      "priority": 1,
+      "decision": "provisional first choice",
+      "open_questions": [
+        "Locate the exact overlap with Persan 348 couplets 1-42.",
+        "Confirm the object-specific image reuse statement before public release."
+      ]
+    },
+    {
+      "id": "bl-eap1326-1-55",
+      "repository": "Kokand Literary Museum; digitised by the British Library Endangered Archives Programme",
+      "shelfmark": "EAP1326/1/55; original institution reference KP7346",
+      "date": "19th century",
+      "region": "Central Asia",
+      "extent": "67 TIFF images; 67 IIIF Canvases",
+      "manifest": "https://eap.bl.uk/archive-file/EAP1326-1-55/manifest",
+      "catalogue": "https://eap.bl.uk/archive-file/EAP1326-1-55",
+      "iiif_presentation": "3",
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "priority": 2,
+      "decision": "reserve candidate",
+      "open_questions": [
+        "Locate the exact overlap with Persan 348 couplets 1-42.",
+        "Evaluate the value of a nineteenth-century Central Asian witness for the next research phase."
+      ]
+    }
+  ]
+}
